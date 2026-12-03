@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "checked_at": "2026-12-02T01:38:38Z",
+  "checked_at": "2026-12-03T06:36:16Z",
   "source": "GitHub Actions / scripts/check_health.py",
   "sites": [
     {
@@ -8,22 +8,25 @@
       "dns": {
         "status": "ok",
         "A": [
-          "185.199.108.153",
-          "185.199.109.153",
-          "185.199.110.153",
-          "185.199.111.153"
+          "104.21.13.110",
+          "172.67.155.223"
         ],
-        "AAAA": []
+        "AAAA": [
+          "2606:4700:3031::ac43:9bdf",
+          "2606:4700:3036::6815:d6e"
+        ]
       },
       "tls": {
-        "status": "fail"
+        "status": "ok",
+        "expires_at": "2027-03-03T05:29:54Z"
       },
       "http": {
         "status": "ok",
         "status_code": 200
       },
       "https": {
-        "status": "fail"
+        "status": "ok",
+        "status_code": 200
       }
     },
     {
