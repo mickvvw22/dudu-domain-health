@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "checked_at": "2026-12-12T21:46:42Z",
+  "checked_at": "2026-12-13T12:21:20Z",
   "source": "GitHub Actions / scripts/check_health.py",
   "sites": [
     {
